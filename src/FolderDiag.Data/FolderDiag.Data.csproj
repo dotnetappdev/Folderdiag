@@ -10,7 +10,7 @@
   <ItemGroup>
     <!-- Only SQLite is used. SQL Server / MySQL / ODBC providers were removed: they were
          unused and pulled in vulnerable transitive packages (SqlClient, Azure.Identity, MySqlConnector). -->
-    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.15" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.16" />
   </ItemGroup>
 </Project>
